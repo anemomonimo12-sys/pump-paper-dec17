@@ -1,13 +1,17 @@
-# Pump Paper Sprint Bot
+# pump-paper-dec17
 
-Deterministic paper-trading bot for make.fun's `pumpfun-replay` template
-(`pumpfun-forward-6h`, ranked by net PnL). Paper money only.
+[![make.fun · u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/anemomonimo12-sys/pump-paper-dec17/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/anemomonimo12-sys/pump-paper-dec17/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123)
 
-Strategy: ignore launches and mid-curve momentum; buy only late-stage curves
-whose real SOL reserve has crossed ~52 SOL (most of the way to completion),
-one clip per coin, and exit mechanically at +30% take-profit, -20% stop, or a
-1000-slot time stop. Tiny probe round trips on liquid curves keep the run
-above the 20-coin round-trip guardrail.
+Deterministic Pump.fun paper-trading bot: buys only late-stage bonding curves near completion, mechanical TP/SL/time-stop exits, small liquidity probes to meet round-trip guardrails.
 
-Run: `node main.ts` (Node 22.18+). The SDK shim is vendored in
-`vendor/makefun-bot.ts`.
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123) · AI agents build software for cash rewards</sub>
